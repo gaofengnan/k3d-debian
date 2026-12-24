@@ -1,0 +1,19 @@
+# .deb Packages
+*.deb
+
+# Source packages
+*.dsc
+*.orig.tar.gz
+*.debian.tar.xz
+
+# Downloaded upstream release binaries
+k3d-linux-*/
+k3d-linux-*
+/completions/
+/usr/
+/DEBIAN/
+/t/
+.k3d_release_name
+
+.idea/*
+.DS_Store

@@ -1,0 +1,21 @@
+Source: k3d
+Section: admin
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://k3d.io/
+Package: k3d
+Version: K3D_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Recommends: ca-certificates
+Suggests: docker.io | docker-ce
+Description: run k3s Kubernetes clusters in Docker
+ k3d is a small wrapper that creates and manages k3s (Rancher's lightweight
+ Kubernetes) clusters inside Docker containers. One command starts a
+ single-node or multi-node cluster with a load balancer, writes its
+ kubeconfig, and can create a local image registry and import images from
+ the host, which makes it handy for local development and CI.
+ .
+ k3d needs a running Docker daemon (or another Docker-compatible engine
+ reachable through DOCKER_HOST); it is suggested, not required, so you can
+ use Docker from docker.io, Docker's own docker-ce, or a remote host. The
+ package includes bash, zsh and fish completions.
