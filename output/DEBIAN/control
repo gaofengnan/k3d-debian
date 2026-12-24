@@ -1,10 +1,10 @@
 Source: k3d
 Section: admin
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://k3d.io/
 Package: k3d
-Version: K3D_VERSION-BUILD_VERSION~griffo
+Version: K3D_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Recommends: ca-certificates
 Suggests: docker.io | docker-ce
